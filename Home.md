@@ -35,47 +35,44 @@ Each level is going to contain a gun, an Alien, an obstacle and an alien technol
 ### Technical
 
 #### Scenes
-* MainMenu
-*Level_0 (Level Select)
-*Level_1
-*Level_2
+* MainMenu /n Levels /n Game Select
 
 #### Controls/Input
 Swing like gun mechanism.
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  * Only GameScene
 * SKS
-  * [list SKS files you will need to create]
+  * MainMenu /n Levels /n Game Select
 
 [Back to top ^](#)
 
 ---
 
 ### MVP Milestones
-[The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+SlingShot Mechanic, a removable target, a win screen and a game Over screen. Then after that is done for the MVP... Animations, Sound Effects, MANY Levels and more game Mechanics.
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+* Creating New Mechanics
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* Creating More Levels
 
 #### Week 3
-* [goals for the week]
+* Creating and implementing Animations and Sound effects.
 
 #### Week 4
-* [goals for the week, should be finishing all core gameplay]
+* Creating ADD-ONS
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Make Everything work Nicely!
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Find name and best way to spread.
 
 [Back to top ^](#)

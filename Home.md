@@ -20,13 +20,13 @@
 ### Game Design
 
 #### Objective
-The goal of the game is to use the alien technology in each level to kill the Alien preventing you to pass to the next level.
+The goal of the game is to compete all the puzzles. The puzzles are levels that can only be completed by finding a way to eliminate the enemy NPC before the time runs out.
 
 #### Gameplay Mechanics
-The Game consists of a gun with a swing mechanic that allows the player to decide the angle and power of the shot.
+The game mechanics include a slingshot that allows the use of the only object that can eliminate the enemy. The game includes a teleport mechanic that has to be used in many of the puzzles to eliminate the enemy. Force fields are also placed in many levels to complicate the game. To unlock levels there is going to be a star requirement. Stars are collected by completing levels. There is a life system that will limit the user's number of tries in completing the game. The game will run until the object hits the ground or the time runs out, a life is subtracted and zero stars are given. 
 
 #### Level Design
-Each level is going to contain a gun, an Alien, an obstacle and an alien technology to defeat the alien.
+The slingshot Mechanism is located on the left side of the screen. The enemy is protected by lasers or placed in hard to reach locations with a simple sling mechanism. For this reason the user has to utilize other in game mechanics such as teleports or field forces that are going to be already placed in the various puzzles.
 
 [Back to top ^](#)
 
@@ -35,44 +35,104 @@ Each level is going to contain a gun, an Alien, an obstacle and an alien technol
 ### Technical
 
 #### Scenes
-* MainMenu /n Levels /n Game Select
+* Main Menu
+* Level Select
+* Levels (≈ 200)
 
 #### Controls/Input
-Swing like gun mechanism.
+Dragging the slingshot to find an angle and speed for the object. Pinching for the movement of the camera.
 
 #### Classes/SKS
 * Classes
-  * Only GameScene
+  * GameScene
+  * MainMenu
+  * Level Select
+  * Projectile
 * SKS
-  * MainMenu /n Levels /n Game Select
+  * Enemy
+  * Levels
 
 [Back to top ^](#)
 
 ---
 
 ### MVP Milestones
-SlingShot Mechanic, a removable target, a win screen and a game Over screen. Then after that is done for the MVP... Animations, Sound Effects, MANY Levels and more game Mechanics.
+Complete a working scoring system, a levels system, in game mechanics and a game over.
 
 #### Week 1
 _planing your game_
-* Creating New Mechanics
+* Finish MVP
 
 #### Week 2
-_finishing a playable build_
-* Creating More Levels
+[Monday, July 17th]
+* Increase number of in game Mechanics [3 Hours]
+* Increase causes of game over [1 Hour]
+* Remove Slingshot and Replace with some better Asset [2 Hours]
+
+[Tuesday, July 18th]
+* Add Dotted Line for projectile prediction [4 Hours]
+* Add new assets to the ball and explosions animation on game over [1.5 hours]
+* Change the Asset for the ground [.5 hours]
+
+[Wednesday, July 19th]
+* Add Game Sound Effects [4 Hours]
+* Improve Assets for Main Menu [2 Hours]
+
+[Thursday, July 20th]
+* Completely redesigned Level Select [3 Hours]
+* New GUI [3 Hours]
+
+[Friday, July 21th]
+* New Stars [2 Hours]
+* Complete Level Animation with emitters[3 Hours]
 
 #### Week 3
-* Creating and implementing Animations and Sound effects.
+[Monday, July 24th]
+* Unlock New Level Category [6 Hours]
+  * Animations
+  * Number of stars
+
+[Tuesday, July 25th]
+* Add In game Collectables [6 Hours]
+  * Create Collectable
+  * Improve animation
+  * Add Sound Effect
+  * Add an equivalent equalling to a life
+
+[Wednesday, July 26th]
+* Add 30 sec. advertisements that equal a life [6 Hours]
+  * Research a bunch
+  * Debug
+
+[Thursday, July 27th]
+* Add unlockable items [6 Hours]
+  * Unlockable by 
+    * Completing Challenges
+    * By completing levels
+
+[Friday, July 28th]
+* In App purchase [6 Hours]
+  * Monthly subscription for lifes
+  * Purchase of lives
+  * Purchase of Items
+
 
 #### Week 4
-* Creating ADD-ONS
+[Monday, July 31th]
+* Add the ability to share to Facebook [6 Hours]
+  * For lifes and Items
 
-#### Week 5
-_starting the polish_
-* Make Everything work Nicely!
+[Tuesday, August 1st]
+* Create More levels [Entire day]
 
-#### Week 6
-_submitting to the App Store_
-* Find name and best way to spread.
+[Wednesday, August 2nd]
+* Create More levels [Entire day]
+
+[Thursday, August 3rd]
+* Add items [Entire day]
+
+[Friday, August 4th]
+* Fix all small bugs.
+* Submit to the App Store
 
 [Back to top ^](#)

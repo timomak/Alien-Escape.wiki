@@ -14,13 +14,15 @@
     * [Week 4](#week-4)
     * [Week 5](#week-5)
     * [Week 6](#week-6)
+    * [Week 7](#week-7)
+    * [Week 8](#week-8)
 
 ---
 
 ### Game Design
 
 #### Objective
-The goal of the game is to compete all the puzzles. The puzzles are levels that can only be completed by finding a way to eliminate the enemy NPC before the time runs out.
+The goal of the game is to compete all the puzzles. The puzzles are levels that can only be completed by finding a way to eliminate the enemy NPC before the time runs out. 
 
 #### Gameplay Mechanics
 The game mechanics include a slingshot that allows the use of the only object that can eliminate the enemy. The game includes a teleport mechanic that has to be used in many of the puzzles to eliminate the enemy. Force fields are also placed in many levels to complicate the game. To unlock levels there is going to be a star requirement. Stars are collected by completing levels. There is a life system that will limit the user's number of tries in completing the game. The game will run until the object hits the ground or the time runs out, a life is subtracted and zero stars are given. 
@@ -38,6 +40,7 @@ The slingshot Mechanism is located on the left side of the screen. The enemy is 
 * Main Menu
 * Level Select
 * Levels (≈ 200)
+* Shop
 
 #### Controls/Input
 Dragging the slingshot to find an angle and speed for the object. Pinching for the movement of the camera.
@@ -134,5 +137,28 @@ _planing your game_
 [Friday, August 4th]
 * Fix all small bugs.
 * Submit to the App Store
+
+#### Week 5
+[Monday, August 14th]
+* Add the ability to share to Facebook [6 Hours]
+  * For lifes and Items
+* Add More assets
+  * Add swipe mechanism and guide on current position in Shop
+* New GUI
+
+#### Week 6
+* Add More assets
+  * In app purchase apps
+* Timer to gain lifes
+  * Ads optional
+* Text
+  *"You won" or "Time's out"
+
+#### Week 7
+* 3D Level select
+
+#### Week 8
+* Begin to add more planets and new game mechanic for each planet
+* Create animations for story telling
 
 [Back to top ^](#)
